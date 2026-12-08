@@ -93,6 +93,7 @@ services:
 
   minio:
     image: bitnamilegacy/minio:latest
+    user: "0:0"
     container_name: minio-theater
     command: server --console-address ":9001" /data
     ports:
